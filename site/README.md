@@ -36,7 +36,7 @@ When R = 0 the principal direction is undefined.
 4. εx = 600; εy = (200−400−600)/3 = −266.67; γxy = 2(300)/√3 = 346.41. Mean 166.67; R = √(433.33²+173.21²) = 466.67; ε1,2 = 633.33, −300.00; θp1 = ½ atan2(346.41,866.67) = 10.89°. E/(1−ν²) = 78.555 GPa; σ1 = 78.555(633.33−99.00)/1000 = 41.97; σ2 = 78.555(−300+209.00)/1000 = −7.15.
 
 ## Run and deploy
-Run locally: open index.html in a modern browser. Deploy: create a public GitHub repository, upload index.html and README.md to the root, then Settings > Pages > Deploy from a branch > main, / (root) > Save.
+Run locally: open `site/index.html` in a modern browser. The static site files are in `site/`; configure your hosting platform to publish that directory. GitHub Pages branch-based publishing only supports the repository root or `/docs`, so publishing from `site/` requires a Pages workflow configured to upload `site/`.
 
 ## Validation results
 Computed by running the app's calculation functions.
